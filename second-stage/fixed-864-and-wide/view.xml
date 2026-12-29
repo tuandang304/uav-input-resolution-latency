@@ -1,0 +1,4 @@
+<signal name="ap_864" digits="3" better="higher"/>
+<signal name="ap_r896" digits="3" better="higher"/>
+<signal name="ap_r1024" digits="3" better="higher"/>
+<view headline="ap_r1024"><stats of="ap_864 ap_r896 ap_r1024"/></view>

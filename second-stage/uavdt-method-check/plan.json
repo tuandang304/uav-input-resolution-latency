@@ -1,0 +1,1 @@
+{"plan":[{"phase":"setup","of":1,"unit":"archive"},{"phase":"scoring","of":30,"unit":"inputs"},{"phase":"summary","of":1,"unit":"table"}],"brief":{"question":"Does the 16:9 input lead at equal pixels hold on UAVDT?","noise":"Means appear only at the end. The held-out set has six sequences."}}

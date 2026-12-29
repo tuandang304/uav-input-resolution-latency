@@ -1,0 +1,4 @@
+<signal name="loss" label="Detector loss" better="lower"/>
+<signal name="train_mse" label="Selector training MSE" better="lower" digits="5"/>
+<signal name="stop_mse" label="Held-out group MSE" better="lower" digits="5"/>
+<view headline="stop_mse train_mse loss"><chart y="loss"/><chart y="train_mse stop_mse"/><stats of="loss train_mse stop_mse"/></view>

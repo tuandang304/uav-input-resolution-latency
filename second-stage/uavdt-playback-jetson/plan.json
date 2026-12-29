@@ -1,0 +1,34 @@
+{
+ "plan": [
+  {
+   "phase": "setup",
+   "of": 1,
+   "unit": "setup"
+  },
+  {
+   "phase": "export",
+   "of": 24,
+   "unit": "engines"
+  },
+  {
+   "phase": "download",
+   "of": 1,
+   "unit": "archive"
+  },
+  {
+   "phase": "timing",
+   "of": 647088,
+   "unit": "frames"
+  },
+  {
+   "phase": "summary",
+   "of": 1,
+   "unit": "table"
+  }
+ ],
+ "brief": {
+  "question": "Do whole UAVDT sequences run over the mean budget when played in order on the device?",
+  "healthy": "Per checkpoint: eight policies back to back over 20 sequences, then five conditions at one camera interval.",
+  "noise": "The late share is meant to be high for the ordered rule. Each checkpoint first waits for three quiet windows."
+ }
+}

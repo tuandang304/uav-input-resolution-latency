@@ -1,0 +1,103 @@
+{
+  "plan": [
+    {
+      "phase": "install",
+      "of": 1,
+      "unit": "environment"
+    },
+    {
+      "phase": "download",
+      "of": 1,
+      "unit": "dataset"
+    },
+    {
+      "phase": "train0",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "label1",
+      "unit": "images"
+    },
+    {
+      "phase": "train1",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "label0",
+      "unit": "images"
+    },
+    {
+      "phase": "resize",
+      "of": 1,
+      "unit": "dataset"
+    },
+    {
+      "phase": "selector-square42",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "export-square42",
+      "of": 548,
+      "unit": "images"
+    },
+    {
+      "phase": "selector-square137",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "export-square137",
+      "of": 548,
+      "unit": "images"
+    },
+    {
+      "phase": "selector-square2027",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "export-square2027",
+      "of": 548,
+      "unit": "images"
+    },
+    {
+      "phase": "selector-wide42",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "export-wide42",
+      "of": 548,
+      "unit": "images"
+    },
+    {
+      "phase": "selector-wide137",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "export-wide137",
+      "of": 548,
+      "unit": "images"
+    },
+    {
+      "phase": "selector-wide2027",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "export-wide2027",
+      "of": 548,
+      "unit": "images"
+    }
+  ],
+  "brief": {
+    "question": "Can a small RGB CNN regress the out-of-fold minimum-loss detector size?",
+    "healthy": "Two 30-epoch fold detectors, labels for six square and four 16:9 inputs, then three selectors per family, each exported and scored on 548 validation images.",
+    "worth_a_flag": "Nonfinite loss, missing checkpoint, empty selector split, collapsed full-run targets or mismatched export.",
+    "noise": "Selectors stop early at patience 5. Hours in Kaggle's queue print nothing."
+  }
+}

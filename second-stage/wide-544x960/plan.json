@@ -1,0 +1,1 @@
+{"plan":[{"phase":"setup","of":1,"unit":"setup"},{"phase":"download","of":1,"unit":"archive"},{"phase":"inference","of":4830,"unit":"images"},{"phase":"summary","of":1,"unit":"table"}],"brief":{"question":"Does a fixed 544x960 input reach the 16:9 rule's 16.01 AP at the same pixel count?","noise":"Metrics are emitted only at the end."}}

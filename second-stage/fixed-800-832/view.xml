@@ -1,0 +1,3 @@
+<signal name="rule_minus_800" digits="3" better="higher"/>
+<signal name="rule_minus_832" digits="3" better="higher"/>
+<view headline="rule_minus_800"><stats of="rule_minus_800 rule_minus_832"/></view>

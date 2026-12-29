@@ -1,0 +1,3 @@
+<signal name="global_ap" digits="4" better="higher"/>
+<signal name="within_ap" digits="4" better="higher"/>
+<view headline="within_ap"><stats of="global_ap within_ap"/></view>

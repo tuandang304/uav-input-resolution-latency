@@ -1,0 +1,29 @@
+{
+  "plan": [
+    {
+      "phase": "install",
+      "of": 1,
+      "unit": "environment"
+    },
+    {
+      "phase": "download",
+      "of": 1,
+      "unit": "dataset"
+    },
+    {
+      "phase": "train",
+      "of": 30,
+      "unit": "epochs"
+    },
+    {
+      "phase": "eval",
+      "of": 2,
+      "unit": "sizes"
+    }
+  ],
+  "brief": {
+    "question": "How do 640 and 896 compare after 30 epochs?",
+    "healthy": "Finite loss, rising diagnostic AP. Two sizes reported after paired timing.",
+    "worth_a_flag": "Nonfinite loss, no saved checkpoint, duplicate files or persistent zero AP after epoch 5."
+  }
+}

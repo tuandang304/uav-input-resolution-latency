@@ -1,0 +1,1 @@
+{"plan":[{"phase":"setup","of":1,"unit":"archive"},{"phase":"analysis","of":19539,"unit":"policy draws"},{"phase":"summary","of":1,"unit":"comparison"}],"brief":{"question":"Do the frozen detail rules beat fixed inputs at equal pixels on RT-DETRv2-S?","noise":"Deltas appear only at the end."}}

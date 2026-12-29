@@ -1,0 +1,35 @@
+{
+  "plan": [
+    {
+      "phase": "install",
+      "of": 1,
+      "unit": "environment"
+    },
+    {
+      "phase": "download",
+      "of": 1,
+      "unit": "dataset"
+    },
+    {
+      "phase": "train",
+      "of": 15,
+      "unit": "epochs"
+    },
+    {
+      "phase": "eval",
+      "of": 11,
+      "unit": "sizes"
+    },
+    {
+      "phase": "test",
+      "of": 11,
+      "unit": "sizes"
+    }
+  ],
+  "brief": {
+    "question": "Does the fixed-input order of RT-DETRv2-S hold on test-dev and over three seeds?",
+    "healthy": "Fifteen epochs, then eleven FP32 inputs on validation and on test-dev. Training monitors replay AP every five epochs.",
+    "noise": "pip dependency-conflict lines about gradio and diffusers are harmless; AP is reported only at epochs 5, 10 and 15.",
+    "worth_a_flag": "Nonfinite loss, skipped optimizer updates throughout an epoch, incomplete size coverage or duplicate images across splits."
+  }
+}

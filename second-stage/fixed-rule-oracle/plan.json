@@ -1,0 +1,1 @@
+{"plan":[{"phase":"setup","of":1,"unit":"archive"},{"phase":"analysis","of":18144,"unit":"policy draws"},{"phase":"summary","of":1,"unit":"comparison"}],"brief":{"question":"Do fixed inputs, square or 16:9, match or beat the 640/896 rule and a ground-truth-ranked selector on test-dev AP?","noise":"Deltas appear only at the end."}}

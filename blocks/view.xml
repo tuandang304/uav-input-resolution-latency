@@ -1,0 +1,3 @@
+<signal name="full" digits="4" better="higher"/>
+<signal name="reduced" digits="4" better="higher"/>
+<view headline="full"><stats of="full reduced"/></view>

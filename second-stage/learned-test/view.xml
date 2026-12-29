@@ -1,0 +1,3 @@
+<signal name="quota_minus_rule" digits="3"/>
+<signal name="rank_minus_fixed" digits="3"/>
+<view headline="quota_minus_rule rank_minus_fixed"><stats of="quota_minus_rule rank_minus_fixed"/></view>

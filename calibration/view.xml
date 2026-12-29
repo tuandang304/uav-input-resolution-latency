@@ -1,0 +1,3 @@
+<signal name="masked" digits="6" better="higher"/>
+<signal name="held_ms" digits="3" better="lower"/>
+<view headline="masked"><stats of="masked held_ms"/><chart y="masked" mark="points"/></view>

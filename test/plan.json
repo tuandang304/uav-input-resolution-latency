@@ -1,0 +1,1 @@
+{"plan":[{"phase":"setup","of":1,"unit":"environment"},{"phase":"download","of":1,"unit":"archive"},{"phase":"inference","of":9660,"unit":"calls"},{"phase":"summary","of":1,"unit":"comparison"}],"brief":{"question":"Does frozen routing improve masked AP at the observed JPEG-to-box latency on test-dev?","noise":"Deltas are computed only after three seeds."}}
