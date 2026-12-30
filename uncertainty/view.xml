@@ -1,4 +1,0 @@
-<signal name="ap_delta" digits="4" better="higher"/>
-<signal name="ms_delta" digits="3" better="lower"/>
-<signal name="p95_delta" digits="3" better="lower"/>
-<view headline="ap_delta"><stats of="ap_delta ms_delta p95_delta"/></view>

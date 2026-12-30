@@ -30,7 +30,7 @@ The sensitivity script inherited an introductory config line about 100 schedules
 
 ## Second stage
 
-The second-stage directory holds the fixed-input sweep, the 16:9 inputs, the learned selectors, RT-DETRv2-S, UAVDT and the Jetson sessions. Each folder has the source at the commit that ran, the run identifier and the saved results. In timing-<seed>-<mode>.npz the data array has axes image, policy and the entries of columns. Mode ap uses confidence 0.001 and 1000 detections, deploy uses 0.25 and 300. Sessions 1 to 3 give the averages in the paper. Session 4 repeats the 13 policies and adds the gain selector.
+The second-stage directory holds the fixed-input sweep, the 16:9 inputs, the learned selectors, RT-DETRv2-S, UAVDT and the Jetson sessions. Each folder has the source at the commit that ran, the run identifier and the saved results. In timing-<seed>-<mode>.npz the data array has axes image, policy and the entries of columns. Mode ap uses confidence 0.001 and 1000 detections, as in the paper. Sessions 1 to 3 give the averages in the paper. Session 4 repeats the 13 policies and adds the gain selector.
 
 The analysis directory holds the scripts for the figures, the group budgets, the queue simulation and the Jetson intervals. They read the original folder layout under the home directory and are archived for inspection. Images, labels, weights and raw detections are excluded.
 
@@ -42,7 +42,6 @@ The analysis directory holds the scripts for the figures, the group budgets, the
 | rtdetr-frozen-rule | 6c575fae-9cee-4fce-9ec0-6cc249b83bb0 | 03fc330 |
 | capped-rule | e1f9ab03-4a18-47dc-a81f-b8b153bf899e | 31c61f4 |
 | uavdt-playback-jetson | 46865633-95f9-485c-91bc-476e1d044622 | 6c88e9a |
-| laptop-repeat-not-used | ff9c7edb-57bf-4890-880f-4fce7b507a08 | 77b3f9e |
 | fixed-800-832 | 27c524d4-1ed6-48a6-b966-1edb568c0eff | 5dc2379 |
 | fixed-864-and-wide | ec94e339-5082-49b0-bb99-c6a4d5e8c268 | 9a132c6 |
 | wide-static | 9a90789f-3cea-491f-bab8-f3787b8f84ed | 1d4c4d6 |
@@ -57,7 +56,6 @@ The analysis directory holds the scripts for the figures, the group budgets, the
 | gain-test | 9957ff4e-b9fa-4f67-b711-4c6a9439137d | c80d0b9 |
 | rtdetr-square | 35ce39d6-8991-4c14-aee3-68e45fa2077d | 2af381f |
 | rtdetr-mixed | 1edd43f0-fe1c-4af1-afba-9b599885c414 | e819a99 |
-| uavdt-method-check | db6403a5-f2cc-4e85-a657-6b272f1df01b | e7dd03c |
 | uavdt-test | 91e01199-4f25-4f71-94b8-1345e1cdb85e | d10143a |
 | jetson-fp16-ap | 3c504cbb-8fa3-4906-bc5d-a1bf84130f83 | 49aadd1 |
 | jetson-gain-ap | 3758ef43-24e2-4c05-a70c-935ace59b4bc | e7b84da |
@@ -69,7 +67,7 @@ The analysis directory holds the scripts for the figures, the group budgets, the
 
 ## Selection by remaining time
 
-second-stage/time-based-selection holds the simulation on the VisDrone video validation sequences. jetson_score.py recorded the call times (trace-<seed>.npz) and the boxes. stream.py is the simulator and the wider sweep (st-<seed>.txt), ceil.py gives the values without load and sequence intervals (ce-<seed>.txt), and table.py gives the table of the supplement (tb-<seed>.txt, one JSON line per load with AP and the percentage of scored frames whose own boxes were ready). The recorded boxes and the annotations are not included, so the simulation cannot be rerun from this folder alone. The traces also hold test-dev times; no test-dev video frame was scored.
+second-stage/time-based-selection holds the simulation on the VisDrone video validation sequences. jetson_score.py recorded the call times (trace-<seed>.npz) and the boxes. stream.py is the simulator, and table.py runs it for the inputs and loads of the check (tb-<seed>.txt, one JSON line per load with AP and the percentage of scored frames whose own boxes were ready). The recorded boxes and the annotations are not included, so the simulation cannot be rerun from this folder alone. The traces also hold test-dev times; no test-dev video frame was scored.
 
 ## License
 

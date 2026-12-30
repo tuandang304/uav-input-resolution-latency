@@ -1,1 +1,0 @@
-{"plan":[{"phase":"setup","of":1,"unit":"checks"},{"phase":"download","of":1,"unit":"dimensions"},{"phase":"audit","of":5442,"unit":"steps"},{"phase":"summary","of":1,"unit":"audit"}],"brief":{"question":"Does the ranking survive the toolkit scoring protocol?","noise":"AP contrasts appear only after all checkpoints."}}

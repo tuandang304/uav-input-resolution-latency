@@ -1,4 +1,0 @@
-<signal name="loss" label="Training loss" better="lower" digits="4"/>
-<signal name="r2_wide" label="Held-out R2, 16:9 pair" better="higher" digits="4"/>
-<signal name="lift_share" label="Share of the best possible lift" better="higher" digits="4"/>
-<view headline="r2_wide lift_share loss"><chart y="loss"/><stats of="r2_wide lift_share"/></view>

@@ -1,1 +1,0 @@
-{"plan": [{"phase": "setup", "of": 1, "unit": "setup"}, {"phase": "download", "of": 1, "unit": "archive"}, {"phase": "inference", "of": 9660, "unit": "images"}, {"phase": "summary", "of": 1, "unit": "table"}], "brief": {"question": "Does the frozen rule beat fixed 800 or 832 px in AP?", "noise": "Metrics are emitted only at the end."}}

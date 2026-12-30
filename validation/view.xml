@@ -1,4 +1,0 @@
-<signal name="masked" label="Masked AP" digits="6" better="higher"/>
-<signal name="small" label="Small AP" digits="6" better="higher"/>
-<signal name="mean_ms" digits="3" better="lower"/>
-<view headline="masked"><stats of="masked small mean_ms"/><chart y="masked small" mark="points"/></view>

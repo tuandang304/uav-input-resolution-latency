@@ -1,8 +1,0 @@
-<signal name="loss" better="lower"/>
-<signal name="size"/>
-<signal name="ap" label="Diagnostic AP" better="higher" digits="5"/>
-<signal name="ap50" better="higher" digits="5"/>
-<signal name="median_ms" better="lower"/>
-<signal name="p95_ms" better="lower"/>
-<signal name="monitor_ap" better="higher" digits="4"/>
-<view headline="ap monitor_ap loss"><chart y="monitor_ap"/><chart y="loss"/><stats of="size loss ap ap50 median_ms p95_ms"/><chart y="median_ms p95_ms"/></view>

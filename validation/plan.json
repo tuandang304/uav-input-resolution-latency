@@ -1,1 +1,0 @@
-{"plan":[{"phase":"setup","of":1,"unit":"environment"},{"phase":"download","of":1,"unit":"archive"},{"phase":"inference","of":9864,"unit":"calls"},{"phase":"score","of":75,"unit":"policies"}],"brief":{"question":"Does image detail allocation beat fixed 768 and equal-fraction random selection?","noise":"Scores arrive after timing all three checkpoints."}}

@@ -2,7 +2,7 @@
 import numpy as np
 from pathlib import Path
 d=Path.home()/".cache/uav-jetson-s4/2e45fda3"; rng=np.random.default_rng(0)
-for m in("ap","deploy"):
+for m in("ap",):
     Z=[np.load(d/f"timing-{s}-{m}.npz") for s in(42,137,2027)]; X=np.stack([z["data"] for z in Z]); P=Z[0]["policies"].tolist(); i=P.index
     g=np.array([n.split("_")[0] for n in Z[0]["names"].tolist()]); idx=[np.where(g==u)[0] for u in np.unique(g)]
     F={"gain_square":("640","768","800","832","864","896"),"gain_wide":("s768","s896","s960","s1024","s1152")}; F["rule"]=F["gain_square"];F["wide_rule"]=F["gain_wide"]

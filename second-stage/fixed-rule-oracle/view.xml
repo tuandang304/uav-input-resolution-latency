@@ -1,3 +1,0 @@
-<signal name="rule_minus_s1024" digits="3"/>
-<signal name="oracle_minus_s1024" digits="3"/>
-<view headline="rule_minus_s1024 oracle_minus_s1024"><stats of="rule_minus_s1024 oracle_minus_s1024"/></view>

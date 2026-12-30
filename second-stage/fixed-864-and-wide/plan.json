@@ -1,1 +1,0 @@
-{"plan": [{"phase": "setup", "of": 1, "unit": "setup"}, {"phase": "download", "of": 1, "unit": "archive"}, {"phase": "inference", "of": 14490, "unit": "images"}, {"phase": "summary", "of": 1, "unit": "table"}], "brief": {"question": "Do 864 square or unpadded 1024 inputs reach the rule's 14.77 AP?", "noise": "Metrics are emitted only at the end."}}

@@ -1,3 +1,0 @@
-<signal name="rule_minus_fixed" digits="3"/>
-<signal name="wide_rule_minus_fixed" digits="3"/>
-<view headline="rule_minus_fixed wide_rule_minus_fixed"><stats of="rule_minus_fixed wide_rule_minus_fixed"/></view>

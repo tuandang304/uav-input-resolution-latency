@@ -1,3 +1,0 @@
-<signal name="masked_median" digits="4" better="higher"/>
-<signal name="small_median" digits="4" better="higher"/>
-<view headline="masked_median"><stats of="masked_median small_median"/></view>

@@ -1,3 +1,0 @@
-<signal name="largest_change" label="Largest AP change from FP32" digits="3"/>
-<signal name="ap_s1024" label="FP16 AP at 576x1024" better="higher" digits="3"/>
-<view headline="largest_change ap_s1024"><stats of="largest_change ap_s1024"/></view>

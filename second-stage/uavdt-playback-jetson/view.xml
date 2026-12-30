@@ -1,7 +1,0 @@
-<signal name="rule_over05" label="Sequences over mean + 0.5 ms, square rule" digits="1" better="lower"/>
-<signal name="wide_over05" label="Sequences over mean + 0.5 ms, 16:9 rule" digits="1" better="lower"/>
-<signal name="late_rule" label="Late share, rule in order" digits="3" better="lower"/>
-<signal name="late_shuffled" label="Late share, rule shuffled" digits="3" better="lower"/>
-<signal name="late_832" label="Late share, fixed 832" digits="3" better="lower"/>
-<signal name="valid" label="Valid checkpoints" digits="0" better="higher"/>
-<view headline="rule_over05 late_rule"><stats of="rule_over05 wide_over05 late_rule late_shuffled late_832 valid"/></view>

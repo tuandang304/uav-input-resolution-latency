@@ -1,7 +1,7 @@
 import numpy as np,glob,os
 D=sorted(glob.glob(os.path.expanduser("~/.cache/uav-jetson/*/")))
 rng=np.random.default_rng(0)
-for m in("ap","deploy"):
+for m in("ap",):
     Z=[[np.load(f"{d}timing-{s}-{m}.npz") for s in(42,137,2027)] for d in D]
     P=list(Z[0][0]["policies"]); names=Z[0][0]["names"]; print(len(names),P,Z[0][0]["conf"],Z[0][0]["max_det"])
     assert all((z["names"]==names).all() for d in Z for z in d)

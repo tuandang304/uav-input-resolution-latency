@@ -1,1 +1,0 @@
-{"plan":[{"phase":"setup","of":1,"unit":"calibration"},{"phase":"score","of":69,"unit":"policies"},{"phase":"bootstrap","of":500,"unit":"draws"}],"brief":{"question":"Does bilinear selection with group-disjoint thresholds improve masked AP over 768?","noise":"The last phase resamples groups without interim AP."}}

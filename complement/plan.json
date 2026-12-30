@@ -1,1 +1,0 @@
-{"plan":[{"phase":"setup","of":1,"unit":"environment"},{"phase":"download","of":1,"unit":"archive"},{"phase":"inference","of":6288,"unit":"calls"},{"phase":"summary","of":1,"unit":"cache"}],"brief":{"question":"Can matched random allocations be scored with validated complementary predictions?","noise":"Only final cache counts are emitted."}}

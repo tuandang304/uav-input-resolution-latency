@@ -1,1 +1,0 @@
-{"plan":[{"phase":"setup","of":1,"unit":"validation"},{"phase":"score","of":2412,"unit":"comparisons"},{"phase":"summary","of":1,"unit":"comparison"}],"brief":{"question":"What accuracy comes from choosing individual images at fixed allocation?","noise":"Only final differences are reported."}}

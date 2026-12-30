@@ -1,3 +1,0 @@
-<signal name="verified" digits="0" better="higher"/>
-<signal name="extra" digits="0" better="higher"/>
-<view headline="verified"><stats of="verified extra"/></view>

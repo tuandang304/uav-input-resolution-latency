@@ -1,3 +1,0 @@
-<signal name="cap4_equal_p95" digits="3"/>
-<signal name="cap50_equal_p95" digits="3"/>
-<view headline="cap4_equal_p95 cap50_equal_p95"><stats of="cap4_equal_p95 cap50_equal_p95"/></view>

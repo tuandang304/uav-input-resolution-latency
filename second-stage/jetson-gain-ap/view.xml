@@ -1,3 +1,0 @@
-<signal name="gain_square" label="AP of the square gain selector" better="higher" digits="3"/>
-<signal name="gain_wide" label="AP of the 16:9 gain selector" better="higher" digits="3"/>
-<view headline="gain_square gain_wide"><stats of="gain_square gain_wide"/></view>

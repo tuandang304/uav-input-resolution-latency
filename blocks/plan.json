@@ -1,1 +1,0 @@
-{"plan":[{"phase":"setup","of":1,"unit":"setup"},{"phase":"download","of":1,"unit":"archive"},{"phase":"score","of":606,"unit":"comparisons"},{"phase":"summary","of":1,"unit":"comparison"}],"brief":{"question":"Does the contrast persist within blocks of ten sorted filenames?","noise":"Only final AP differences are emitted."}}

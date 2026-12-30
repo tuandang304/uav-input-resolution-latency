@@ -1,3 +1,0 @@
-<signal name="vs_fixed" digits="4" better="higher"/>
-<signal name="vs_within" digits="4" better="higher"/>
-<view headline="vs_within"><stats of="vs_fixed vs_within"/></view>

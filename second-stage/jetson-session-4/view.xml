@@ -1,8 +1,0 @@
-<signal name="rule_mean" digits="3" better="lower"/>
-<signal name="rule_p95" digits="3" better="lower"/>
-<signal name="gain_wide_p95" digits="3" better="lower"/>
-<signal name="valid" digits="3" better="higher"/>
-<signal name="deploy_rule_p95" digits="3" better="lower"/>
-<signal name="gain_wide_mean" digits="3" better="lower"/>
-<signal name="p95_s1024" digits="3" better="lower"/>
-<view headline="rule_mean"><stats of="rule_mean rule_p95 gain_wide_p95 p95_s1024 deploy_rule_p95 gain_wide_mean valid"/></view>

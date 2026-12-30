@@ -1,3 +1,0 @@
-<signal name="ap_s896" digits="3" better="higher"/>
-<signal name="ap_s1024" digits="3" better="higher"/>
-<view headline="ap_s1024"><stats of="ap_s896 ap_s1024"/></view>
