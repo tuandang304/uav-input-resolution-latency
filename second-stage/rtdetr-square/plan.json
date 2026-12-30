@@ -1,0 +1,14 @@
+{
+  "plan": [
+    {"phase":"install","of":1,"unit":"environment"},
+    {"phase":"download","of":1,"unit":"dataset"},
+    {"phase":"train","of":15,"unit":"epochs"},
+    {"phase":"eval","of":10,"unit":"sizes"}
+  ],
+  "brief": {
+    "question":"How does resolution affect RT-DETRv2-S AP and latency on VisDrone?",
+    "healthy":"Fifteen epochs, then ten FP32 inputs: six square and four 16:9. Training monitors replay AP every five epochs.",
+    "noise":"pip dependency-conflict lines about gradio and diffusers are harmless; AP is reported only at epochs 5, 10 and 15.",
+    "worth_a_flag":"Nonfinite loss, skipped optimizer updates throughout an epoch, incomplete size coverage or duplicate images across splits."
+  }
+}
