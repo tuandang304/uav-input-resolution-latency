@@ -1,6 +1,6 @@
 # Mean latency budgets hide slow frames: per-image input resolution for UAV object detection
 
-Code and numerical results for the paper by Dang Thanh Tuan, Phan Anh Minh, Nguyen Thien Thanh, Huynh Thanh Viet and Nguyen Van Chien. VisDrone and UAVDT images, checkpoint weights and raw detections are not included.
+Code and numerical results for the paper by Dang Thanh Tuan, Phan Anh Minh, Nguyen Thien Thanh, Nguyen Van Chien and Huynh Thanh Viet. VisDrone and UAVDT images, checkpoint weights and raw detections are not included.
 
 Run `python check.py` with NumPy 2.4.2 to verify the exported table against the saved bootstrap draws. This checks the aggregation only. It does not retrain YOLO or score new predictions.
 
