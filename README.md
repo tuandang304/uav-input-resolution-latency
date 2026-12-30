@@ -70,3 +70,7 @@ The analysis directory holds the scripts for the figures, the group budgets, the
 ## Selection by remaining time
 
 second-stage/time-based-selection holds the simulation on the VisDrone video validation sequences. jetson_score.py recorded the call times (trace-<seed>.npz) and the boxes. stream.py is the simulator and the wider sweep (st-<seed>.txt), ceil.py gives the values without load and sequence intervals (ce-<seed>.txt), and table.py gives the table of the supplement (tb-<seed>.txt, one JSON line per load with AP and the percentage of scored frames whose own boxes were ready). The recorded boxes and the annotations are not included, so the simulation cannot be rerun from this folder alone. The traces also hold test-dev times; no test-dev video frame was scored.
+
+## License
+
+The code is released under the GNU Affero General Public License v3.0 (see LICENSE). VisDrone and UAVDT remain under the terms of their owners.
