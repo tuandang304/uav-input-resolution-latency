@@ -65,3 +65,8 @@ The analysis directory holds the scripts for the figures, the group budgets, the
 | jetson-session-2 | 8fc09a19-a8a7-4c41-9e71-28f0f63f7553 | 2bd27ba |
 | jetson-session-3 | 8f4080b3-b607-439e-b404-697d14b794fb | 2bd27ba |
 | jetson-session-4 | 2e45fda3-f8e7-4c70-aa0f-34f331eb0921 | aa34245 |
+| time-based-selection | a548c34e-46f1-43c1-9aa3-e1cd7b589317 | 01cdc10 |
+
+## Selection by remaining time
+
+second-stage/time-based-selection holds the simulation on the VisDrone video validation sequences. jetson_score.py recorded the call times (trace-<seed>.npz) and the boxes. stream.py is the simulator and the wider sweep (st-<seed>.txt), ceil.py gives the values without load and sequence intervals (ce-<seed>.txt), and table.py gives the table of the supplement (tb-<seed>.txt, one JSON line per load with AP and the percentage of scored frames whose own boxes were ready). The recorded boxes and the annotations are not included, so the simulation cannot be rerun from this folder alone. The traces also hold test-dev times; no test-dev video frame was scored.
